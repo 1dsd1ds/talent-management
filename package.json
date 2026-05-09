@@ -1,0 +1,28 @@
+{
+  "name": "cross-organization-talent-system",
+  "version": "1.0.0",
+  "description": "跨组织人才管理系统前端",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4",
+    "pinia": "^2.1.6",
+    "axios": "^1.5.0",
+    "element-plus": "^2.3.5",
+    "@element-plus/icons-vue": "^2.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.4.11",
+    "sass": "^1.64.1",
+    "sass-loader": "^13.3.2",
+    "@types/node": "^20.5.0",
+    "typescript": "^5.2.2",
+    "vue-tsc": "^1.8.8"
+  }
+}

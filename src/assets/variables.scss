@@ -1,0 +1,87 @@
+/* 颜色变量 */
+$primary-color: #409EFF;
+$success-color: #67C23A;
+$warning-color: #E6A23C;
+$danger-color: #F56C6C;
+$info-color: #909399;
+$text-color: #303133;
+$text-color-secondary: #606266;
+$text-color-placeholder: #C0C4CC;
+$border-color: #DCDFE6;
+$border-color-light: #E4E7ED;
+$border-color-lighter: #EBEEF5;
+$border-color-extra-light: #F2F6FC;
+$background-color: #F5F7FA;
+$background-color-light: #FAFAFA;
+
+/* 字体变量 */
+$font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "微软雅黑", Arial, sans-serif;
+$font-size-base: 14px;
+$font-size-small: 13px;
+$font-size-large: 16px;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 600;
+
+/* 边框半径 */
+$border-radius-base: 4px;
+$border-radius-small: 2px;
+$border-radius-round: 20px;
+$border-radius-circle: 50%;
+
+/* 阴影 */
+$box-shadow-base: 0 2px 4px rgba(0, 0, 0, .12), 0 0 6px rgba(0, 0, 0, .04);
+$box-shadow-light: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+$box-shadow-dark: 0 2px 8px rgba(0, 0, 0, .15);
+
+/* 间距 */
+$spacing-base: 8px;
+$spacing-small: 4px;
+$spacing-large: 12px;
+$spacing-xl: 16px;
+$spacing-xxl: 24px;
+
+/* 布局 */
+$header-height: 60px;
+$sidebar-width: 200px;
+$sidebar-collapsed-width: 64px;
+$footer-height: 80px;
+
+/* 响应式断点 */
+$breakpoint-xs: 480px;
+$breakpoint-sm: 768px;
+$breakpoint-md: 992px;
+$breakpoint-lg: 1200px;
+$breakpoint-xl: 1920px;
+
+/* Z-index层级 */
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;
+
+/* 动画时长 */
+$transition-duration-fast: 0.1s;
+$transition-duration-base: 0.2s;
+$transition-duration-slow: 0.3s;
+
+/* 导出CSS变量 */
+:root {
+  --primary-color: #{$primary-color};
+  --success-color: #{$success-color};
+  --warning-color: #{$warning-color};
+  --danger-color: #{$danger-color};
+  --info-color: #{$info-color};
+  --text-color: #{$text-color};
+  --text-color-secondary: #{$text-color-secondary};
+  --border-color: #{$border-color};
+  --background-color: #{$background-color};
+  --font-family: #{$font-family};
+  --font-size-base: #{$font-size-base};
+  --border-radius-base: #{$border-radius-base};
+  --header-height: #{$header-height};
+  --sidebar-width: #{$sidebar-width};
+}
